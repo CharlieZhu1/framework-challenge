@@ -3,9 +3,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Hong Kong Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#fcbd82',
+                        secondary: '#fcf2ea',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body>
-    
+<body class="bg-secondary flex font-sans">
+    <header class="bg-white h-screen w-60 p-5">
+        <h1 class="font-bold text-lg mb-8">Hong Kong Restaurant</h1>
+        <nav>
+            <ul class="space-y-1">
+                <li>
+                    <a class="flex items-center gap-3 px-2 py-2 rounded-lg text-stone-700 hover:bg-secondary cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+                        </svg>
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a class="flex items-center gap-3 px-2 py-2 rounded-lg text-stone-700 hover:bg-secondary cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                        </svg>
+                        Menu
+                    </a>
+                </li>
+                <li>
+                    <a class="flex items-center gap-3 px-2 py-2 rounded-lg text-stone-700 hover:bg-secondary cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+                        </svg>
+                        Orders
+                    </a>
+                </li>
+                <li>
+                    <a class="flex items-center gap-3 px-2 py-2 rounded-lg bg-secondary text-orange-800 font-medium cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
+                        </svg>
+                        Messages
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="flex-1 flex flex-col items-center h-screen">
+        <div class="w-[100%] h-16 p-3">
+            <h2 class="font-bold">Messages</h2>
+        </div>
+        <!-- Chat area -->
+        <div class="bg-white w-[90%] h-[85%] rounded-3xl p-3 flex">
+            <!-- Message list -->
+            <div class="w-[33%] mr-5 overflow-y-auto">
+                <!-- Message item -->
+                <div class="flex items-start gap-3 py-3 border-b border-stone-100 cursor-pointer hover:bg-secondary/50 rounded-lg px-1">
+                    <div class="w-10 h-10 rounded-xl bg-primary/40 text-orange-800 font-semibold text-sm flex items-center justify-center shrink-0">AJ</div>
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between gap-2">
+                            <p class="font-semibold text-sm text-stone-800 truncate">Alice Johnson</p>
+                            <p class="text-xs text-stone-400 shrink-0">09:23 AM</p>
+                        </div>
+                        <p class="text-sm text-stone-500 truncate mt-0.5">Absolutely! We'll reserve a window table for your party. Looking forward to seeing you tonight!</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 py-3 border-b border-stone-100 cursor-pointer hover:bg-secondary/50 rounded-lg px-1">
+                    <div class="w-10 h-10 rounded-xl bg-primary/40 text-orange-800 font-semibold text-sm flex items-center justify-center shrink-0">EW</div>
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between gap-2">
+                            <p class="font-semibold text-sm text-stone-800 truncate">Emily Watson</p>
+                            <p class="text-xs text-stone-400 shrink-0">11:05 AM</p>
+                        </div>
+                        <p class="text-sm text-stone-500 truncate mt-0.5">Is the dim sum set still available for lunch tomorrow?</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 py-3 border-b border-stone-100 cursor-pointer hover:bg-secondary/50 rounded-lg px-1">
+                    <div class="w-10 h-10 rounded-xl bg-primary/40 text-orange-800 font-semibold text-sm flex items-center justify-center shrink-0">JL</div>
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between gap-2">
+                            <p class="font-semibold text-sm text-stone-800 truncate">James Lee</p>
+                            <p class="text-xs text-stone-400 shrink-0">12:42 PM</p>
+                        </div>
+                        <p class="text-sm text-stone-500 truncate mt-0.5">Thanks! We'll arrive around 7 for the Harbour Moon booking.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 py-3 border-b border-stone-100 cursor-pointer hover:bg-secondary/50 rounded-lg px-1">
+                    <div class="w-10 h-10 rounded-xl bg-primary/40 text-orange-800 font-semibold text-sm flex items-center justify-center shrink-0">SC</div>
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between gap-2">
+                            <p class="font-semibold text-sm text-stone-800 truncate">Sarah Chen</p>
+                            <p class="text-xs text-stone-400 shrink-0">01:20 PM</p>
+                        </div>
+                        <p class="text-sm text-stone-500 truncate mt-0.5">Do you have vegetarian options for a party of six this Friday?</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 py-3 border-b border-stone-100 cursor-pointer hover:bg-secondary/50 rounded-lg px-1">
+                    <div class="w-10 h-10 rounded-xl bg-primary/40 text-orange-800 font-semibold text-sm flex items-center justify-center shrink-0">MT</div>
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between gap-2">
+                            <p class="font-semibold text-sm text-stone-800 truncate">Michael Tan</p>
+                            <p class="text-xs text-stone-400 shrink-0">02:08 PM</p>
+                        </div>
+                        <p class="text-sm text-stone-500 truncate mt-0.5">Could you confirm our private room reservation for Saturday night?</p>
+                    </div>
+                </div>
+            </div>
+            <!-- chat box -->
+            <div class="bg-secondary flex-1 rounded-3xl p-3 flex flex-col min-h-0">
+                <!-- Chat header -->
+                <div class="bg-white rounded-2xl px-4 py-3 flex items-center gap-3 shrink-0">
+                    <div class="w-11 h-11 rounded-full bg-primary/40 text-orange-800 font-semibold text-sm flex items-center justify-center shrink-0">AJ</div>
+                    <div>
+                        <p class="font-semibold text-stone-800">Alice Johnson</p>
+                        <p class="text-xs text-stone-400 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                            Online
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Messages -->
+                <div class="flex-1 overflow-y-auto py-4 px-2 space-y-4">
+                    <p class="text-center text-xs text-stone-400">Today, Nov 29</p>
+
+                    <!-- Incoming -->
+                    <div class="flex items-end gap-2 max-w-[75%]">
+                        <div class="w-8 h-8 rounded-full bg-primary/40 text-orange-800 font-semibold text-xs flex items-center justify-center shrink-0">AJ</div>
+                        <div>
+                            <div class="bg-white rounded-2xl px-4 py-3 text-sm text-stone-700 shadow-sm">
+                                Hello! Can I update my reservation for tonight?
+                            </div>
+                            <p class="text-xs text-stone-400 mt-1 ml-1">09:15 AM</p>
+                        </div>
+                    </div>
+
+                    <!-- Outgoing -->
+                    <div class="flex justify-end">
+                        <div class="max-w-[75%]">
+                            <div class="bg-primary/50 rounded-2xl px-4 py-3 text-sm text-stone-800">
+                                Hi Alice! Of course. What would you like to change?
+                            </div>
+                            <p class="text-xs text-stone-400 mt-1 mr-1 text-right">09:17 AM</p>
+                        </div>
+                    </div>
+
+                    <!-- Incoming -->
+                    <div class="flex items-end gap-2 max-w-[75%]">
+                        <div class="w-8 h-8 rounded-full bg-primary/40 text-orange-800 font-semibold text-xs flex items-center justify-center shrink-0">AJ</div>
+                        <div>
+                            <div class="bg-white rounded-2xl px-4 py-3 text-sm text-stone-700 shadow-sm">
+                                I need to add two more guests to the reservation. Is that possible?
+                            </div>
+                            <p class="text-xs text-stone-400 mt-1 ml-1">09:18 AM</p>
+                        </div>
+                    </div>
+
+                    <!-- Outgoing -->
+                    <div class="flex justify-end">
+                        <div class="max-w-[75%]">
+                            <div class="bg-primary/50 rounded-2xl px-4 py-3 text-sm text-stone-800">
+                                Yes, we can accommodate that. Let me update your reservation for a total of four guests.
+                            </div>
+                            <p class="text-xs text-stone-400 mt-1 mr-1 text-right">09:20 AM</p>
+                        </div>
+                    </div>
+
+                    <!-- Incoming -->
+                    <div class="flex items-end gap-2 max-w-[75%]">
+                        <div class="w-8 h-8 rounded-full bg-primary/40 text-orange-800 font-semibold text-xs flex items-center justify-center shrink-0">AJ</div>
+                        <div>
+                            <div class="bg-white rounded-2xl px-4 py-3 text-sm text-stone-700 shadow-sm">
+                                Perfect, thank you! Will there still be a window table available?
+                            </div>
+                            <p class="text-xs text-stone-400 mt-1 ml-1">09:21 AM</p>
+                        </div>
+                    </div>
+
+                    <!-- Outgoing -->
+                    <div class="flex justify-end">
+                        <div class="max-w-[75%]">
+                            <div class="bg-primary/50 rounded-2xl px-4 py-3 text-sm text-stone-800">
+                                Absolutely! We'll reserve a window table for your party. Looking forward to seeing you tonight!
+                            </div>
+                            <p class="text-xs text-stone-400 mt-1 mr-1 text-right">09:23 AM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input -->
+                <div class="bg-white rounded-2xl px-4 py-3 flex items-center gap-3 shrink-0">
+                    <input type="text" placeholder="Type a message.." class="flex-1 bg-transparent text-sm text-stone-700 placeholder-stone-400 outline-none" readonly>
+                    <button type="button" class="bg-primary text-orange-900 font-semibold text-sm px-5 py-2 rounded-xl hover:bg-primary/80">Send</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer></footer>
 </body>
 </html>

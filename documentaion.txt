@@ -1,0 +1,15 @@
+AI documentation for the lab
+
+Style the chatbox interface
+The prompt I used:
+Style the chat UI and only modify the message list and chat box sections.
+For the message list, each item should include a profile picture with user's initials, the user's name,
+a message preview that truncates with ... when too long, and the send time. 
+for the chatbox, it should include a header with the contact's profile picture, the name and an online 
+status. Use the primary color for the user's bubbles and white for the contact's bubbles. Show the 
+contact's profile picture before the bubble and the send time below the bubble. 
+Everything should be static.
+
+Add the navbar icons
+The prompt I used:
+According to the names of the options in the nav bar, add corresponding icons for them. 
